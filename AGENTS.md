@@ -157,7 +157,7 @@ Keep frozen inputs, generated data, and provenance consistent. Recompute the app
 
 ## Local setup and verification
 
-Run commands from the repository root. `package.json` requires Node >=20.9; deployment uses Node 22, Ruby 3.3.5, and Python 3.13. Full builds need Bundler gems, ImageMagick, and Python `nbconvert`. On Windows, native gems may need the RubyInstaller MSYS2 toolchain.
+Run commands from the repository root. `package.json` requires Node >=20.9; deployment uses Node 22, Ruby 3.3 (latest patch), and Python 3.13. Full builds need Bundler gems, ImageMagick, and Python `nbconvert`. On Windows, native gems may need the RubyInstaller MSYS2 toolchain.
 
 ```sh
 npm ci
